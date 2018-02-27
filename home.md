@@ -1,4 +1,4 @@
-<h2>ARCHDefs, A collection of system and compiler default values for OpTrove software</h2>
+<h2>ARCHDefs, a collection of system and compiler default values for OpTrove software</h2>
 
 <p align="justify">
 <b>ARCHDefs</b> provides a set of system and compiler default values for commonly-occurring
